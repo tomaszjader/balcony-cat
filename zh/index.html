@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyCat — 阳台上的猫咪</title>
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-cat/zh/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-cat/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-cat/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-cat/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-cat/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-cat/zh/">
+  <meta property="og:title" content="BalconyCat — 阳台上的猫咪">
+  <meta property="og:description" content="两只猫，一个阳台，还有一只晚归的燕子。">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-cat/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../cat.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../app.js"></script>
+</head>
+<body id="start">
+<a class="skip" href="#koty">跳到正文</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../cat.svg" width="48" height="42" alt="">Balcony<span>Cat</span></a>
+    <nav id="nav" aria-label="主菜单">
+      <a href="#koty">认识猫咪</a>
+      <a href="#kalkulator">小睡计算器</a>
+      <a href="#pytania">常见问题</a>
+    </nav>
+    <a href="#kontakt" class="pill top">联系我们 <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="选择语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>中文<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="菜单"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="和小橘、小礼服一起度过傍晚">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="一只橘色虎斑猫和一只胸前带白毛的黑白猫在紫色矮牵牛花旁，从阳台上向外看。" fetchpriority="high" width="1920" height="1080">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> 六楼的傍晚</div>
+        <h1>阳台上的<br><em>猫咪</em></h1>
+        <p>小橘数燕子，小礼服盯着小橘。<br>当然，得等它们睡醒了才行。</p>
+        <div class="actions">
+          <a class="pill" href="#koty">认识猫咪 <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>听一听</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#koty" class="scroll"><svg class="down"><use href="#arrow"/></svg>滚动页面，让画面动起来</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="koty" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="小橘和小礼服坐在装有防护网的阳台长椅上，一只鸟从屋顶上飞过。" width="800" height="1001" loading="lazy">
+      <figcaption>小橘和小礼服</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">小区趣事</div>
+      <h2>今晚<br><em>谁值班？</em></h2>
+      <p>每天日落前，小橘坐在长椅左边，小礼服坐在右边。从六楼望出去，每根烟囱都看得清清楚楚，还能看到正好三个燕子窝。</p>
+      <p>昨天，最后一只燕子比平时晚回来了七分钟。小橘正要汇报，却发现小礼服已经睡着了。于是它也挨着小礼服蜷成了一团。</p>
+      <a class="link" href="#kalkulator">算算小睡时间 <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="naps">
+    <div class="wrap">
+      <div class="kicker">猫咪小睡计算器</div>
+      <h2>猫咪睡了<em>多久？</em></h2>
+      <p>选一只猫，设置它每天打盹的次数和每次的时长，看看它还剩多少时间观察小区。</p>
+      <form class="calc">
+        <div class="controls">
+          <fieldset class="profiles">
+            <legend>选择猫咪</legend>
+            <label><input type="radio" name="cat" value="rudy" checked><span>小橘</span></label>
+            <label><input type="radio" name="cat" value="frak"><span>小礼服</span></label>
+          </fieldset>
+          <label for="count">每天小睡次数 <output for="count">8</output></label>
+          <input type="range" id="count" min="1" max="12" step="1" value="8">
+          <label for="minutes">每次小睡时长 <output for="minutes">90 分钟</output></label>
+          <input type="range" id="minutes" min="5" max="120" step="5" value="90">
+          <label for="days">天数 <output for="days">7</output></label>
+          <input type="range" id="days" min="1" max="30" step="1" value="7">
+          <small>这是个有趣的时间小游戏。可以按自家猫咪的习惯调整示例数值。</small>
+          <button type="reset">恢复默认值</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>小睡总时长</h3>
+          <strong id="total">84 小时</strong>
+          <progress value="50" max="100" aria-label="小睡占全天的比例"></progress>
+          <div class="split">每天小睡 <b id="daily">12 小时</b></div>
+          <div class="split">每天剩余 <b id="awake">12 小时</b></div>
+          <p id="verdict">半天打盹，半天值班！</p>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">邻居们的提问</div>
+      <h2>谁在<em>喵喵叫？</em></h2>
+      <details open><summary>哪一只是小礼服？</summary>
+        <p>黑衣服、白袜子的那只就是小礼服，连睡觉都穿得这么讲究。橘色虎斑猫就是小橘。</p></details>
+      <details><summary>它们是真实的邻居吗？</summary>
+        <p>小橘和小礼服是故事里的虚构角色。照片和短片由 Higgsfield 生成。第二张照片里，长椅后面就是阳台防护网。</p></details>
+      <details><summary>小睡时间怎么算？</summary>
+        <p>每天的小睡次数乘以每次时长，再乘以天数，就是小睡总时长。用 24 小时减去一天的小睡时长，就得到每天剩余的时间。夜间睡眠不另行计算。</p></details>
+    </div>
+    <figure><img src="../assets/drzemka.jpg" alt="小橘和小礼服依偎着，睡在藤篮里的淡紫色软垫上。" width="720" height="901" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">联系我们</div>
+        <h2>给猫咪<br><em>写封信</em></h2>
+        <p>从你家的阳台能看到什么？写信告诉作者，给猫咪下一次巡逻出个主意。</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">姓名</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="怎么称呼你？">
+        <label for="message">留言</label><textarea id="message" rows="4" required maxlength="1000" placeholder="亲爱的小橘和小礼服……"></textarea>
+        <div class="actions"><button type="submit" class="pill">打开邮箱 <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">复制留言</button></div>
+        <small role="status">请在邮件应用中确认内容并自行发送。</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../cat.svg" alt="" width="44" height="40">Balcony<span>Cat</span></a>
+  <a href="https://tomaszjader.github.io/balcony-pig/zh/">BalconyPig ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-cow/zh/">去 BalconyCow 认识哞哞 ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-farm/zh/">逛逛 BalconyFarm ↗</a>
+  <a href="#start">回到顶部 ↑</a>
+</footer>
+</body>
+</html>

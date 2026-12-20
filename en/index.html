@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyCat — Cats on the Balcony</title>
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-cat/en/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-cat/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-cat/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-cat/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-cat/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-cat/en/">
+  <meta property="og:title" content="BalconyCat — Cats on the Balcony">
+  <meta property="og:description" content="Two cats, one balcony and a swallow running late for the evening patrol.">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-cat/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../cat.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../app.js"></script>
+</head>
+<body id="start">
+<a class="skip" href="#koty">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../cat.svg" width="48" height="42" alt="">Balcony<span>Cat</span></a>
+    <nav id="nav" aria-label="Main menu">
+      <a href="#koty">Meet the cats</a>
+      <a href="#kalkulator">Nap calculator</a>
+      <a href="#pytania">FAQ</a>
+    </nav>
+    <a href="#kontakt" class="pill top">Contact <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="Choose language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>EN<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="An evening with Rudy and Frak">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="A ginger tabby and a black-and-white cat with a white bib look out from a balcony beside purple petunias." fetchpriority="high" width="1920" height="1080">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> Evening on the sixth floor</div>
+        <h1>Cats on <br><em>the balcony.</em></h1>
+        <p>Rudy counts swallows. Frak watches Rudy.<br>Unless they’re both asleep.</p>
+        <div class="actions">
+          <a class="pill" href="#koty">Meet the cats <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>Listen</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#koty" class="scroll"><svg class="down"><use href="#arrow"/></svg>Scroll to bring the scene to life</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="koty" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="Rudy and Frak sit on a bench inside a netted balcony as a bird flies over the rooftops." width="800" height="1001" loading="lazy">
+      <figcaption>Rudy &amp; Frak</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">Around the neighbourhood</div>
+      <h2>Who’s on<br><em>duty tonight?</em></h2>
+      <p>Every evening before sunset, Rudy takes the left end of the bench. Frak sits on the right. From the sixth floor they can see every chimney and exactly three swallows’ nests.</p>
+      <p>Yesterday the last swallow came home seven minutes late. Rudy turned to report the delay, but Frak was already asleep. So he curled up beside him.</p>
+      <a class="link" href="#kalkulator">Add up the naps <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="naps">
+    <div class="wrap">
+      <div class="kicker">Cat nap calculator</div>
+      <h2>How long do <em>cat naps last?</em></h2>
+      <p>Pick one cat. Set the number and length of its naps to see how much time is left for watching the neighbourhood.</p>
+      <form class="calc">
+        <div class="controls">
+          <fieldset class="profiles">
+            <legend>Choose a cat</legend>
+            <label><input type="radio" name="cat" value="rudy" checked><span>Rudy</span></label>
+            <label><input type="radio" name="cat" value="frak"><span>Frak</span></label>
+          </fieldset>
+          <label for="count">Naps per day <output for="count">8</output></label>
+          <input type="range" id="count" min="1" max="12" step="1" value="8">
+          <label for="minutes">Minutes per nap <output for="minutes">90 min</output></label>
+          <input type="range" id="minutes" min="5" max="120" step="5" value="90">
+          <label for="days">Number of days <output for="days">7</output></label>
+          <input type="range" id="days" min="1" max="30" step="1" value="7">
+          <small>Just for fun. Change the sample values to match your cat.</small>
+          <button type="reset">Reset</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>Total nap time</h3>
+          <strong id="total">84 hr</strong>
+          <progress value="50" max="100" aria-label="Share of the day spent napping"></progress>
+          <div class="split">Daily nap time <b id="daily">12 hr</b></div>
+          <div class="split">Rest of the day <b id="awake">12 hr</b></div>
+          <p id="verdict">Half the day for naps. The other half for patrol!</p>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">Questions from the neighbours</div>
+      <h2>What’s all the <em>meowing about?</em></h2>
+      <details open><summary>Which one is Frak?</summary>
+        <p>The one in black with white socks. He dresses up even for a nap. Rudy is the ginger tabby.</p></details>
+      <details><summary>Are these real neighbours?</summary>
+        <p>Rudy and Frak are fictional. We made the photos and film with Higgsfield. In the second photo you can see the balcony netting behind the bench.</p></details>
+      <details><summary>How does the nap calculator work?</summary>
+        <p>We multiply naps per day by the length of one nap and the number of days. We subtract one day’s naps from 24 hours to find the time left. We don’t count overnight sleep separately.</p></details>
+    </div>
+    <figure><img src="../assets/drzemka.jpg" alt="Rudy and Frak snuggle up asleep on a lilac cushion in a wicker basket." width="720" height="901" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">Contact</div>
+        <h2>Letters for<br><em>the cats.</em></h2>
+        <p>What would they spot from your balcony? Send the creator your idea for the cats’ next patrol.</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">Name</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="What’s your name?">
+        <label for="message">Message</label><textarea id="message" rows="4" required maxlength="1000" placeholder="Dear Rudy and Frak…"></textarea>
+        <div class="actions"><button type="submit" class="pill">Open email app <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">Copy message</button></div>
+        <small role="status">You’ll review and send the message in your email app.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../cat.svg" alt="" width="44" height="40">Balcony<span>Cat</span></a>
+  <a href="https://tomaszjader.github.io/balcony-pig/en/">BalconyPig ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-cow/en/">Meet Mućka at BalconyCow ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-farm/en/">Visit BalconyFarm ↗</a>
+  <a href="#start">Back to top ↑</a>
+</footer>
+</body>
+</html>
