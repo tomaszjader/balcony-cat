@@ -325,3 +325,9 @@ html:lang(zh) .result strong{letter-spacing:0}
 .profiles input{position:absolute;width:1px;height:1px;opacity:0}
 .profiles input:checked+span{background:var(--pale);color:var(--violet);border-color:var(--violet)}
 .profiles input:focus-visible+span{outline:3px solid #de683a;outline-offset:3px}
+html:not(:lang(zh)) :is(h1,h2){word-spacing:.06em}
+@media(max-width:560px){
+  html:not(:lang(zh)) h2{line-height:1.07;letter-spacing:-.04em;text-wrap:balance}
+  html:lang(pl) .naps h2{font-size:clamp(34px,10.2vw,44px)}
+  .controls small{margin-top:0}
+}

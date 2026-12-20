@@ -63,7 +63,7 @@ const listen = $('#listen');
 const listenLabel = $('#listen b').textContent;
 const strip = $('.strip');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-let playing = false, target = 0, queued = false, broken = true;
+let playing = false, target = 0, queued = false, broken = false;
 function loadScene() {
   if (!video.hasAttribute('src')) {
     video.preload = 'auto';
